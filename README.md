@@ -11,7 +11,7 @@
 
 👉 **[Launch Live Website](https://IBahaaaldin.github.io/hero-bionic-visors/)**
 
-![Hero 6: Red X Bionic Visor Edition Preview](preview.png)
+![Hero 6: Red X Bionic Visor Edition Preview](https://ibahaaaldin.github.io/hero-bionic-visors/preview.png)
 
 ---
 
